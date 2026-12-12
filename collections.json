@@ -1,0 +1,21 @@
+{
+  "research": [
+    "crypto-research-framing",
+    "crypto-literature-evidence",
+    "crypto-proof-auditor",
+    "crypto-correlation-accounting"
+  ],
+  "writing": [
+    "cryptography-writing",
+    "crypto-prior-work-comparison",
+    "crypto-implementation-evaluation-writing",
+    "crypto-manuscript-qa",
+    "crypto-ai-acknowledgements",
+    "academic-presentations"
+  ],
+  "implementation": [
+    "crypto-protocol-implementation",
+    "crypto-benchmarking",
+    "crypto-research-artifacts"
+  ]
+}
